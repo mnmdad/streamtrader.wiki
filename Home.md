@@ -5,4 +5,4 @@ The purpose of the streamtrader project is to build a browser based real-time tr
 # Team
 At this writing, the team is me, David Hall.  I'm the founder of Agile Architechs, an IT architecture consultancy dedicated to helping large enterprises create an architecture that facilitates Agile.
 # Architecture
-The Architecture of 
+The Architecture is based on Node.js on the server, Faye, Express, Jade, Knockout.
