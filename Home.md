@@ -15,3 +15,8 @@ export x="somevalue"
 # a comment
 export x=/usr/local
 ```
+
+```python
+def myfunc(bladee):
+     return bladee * 5
+```
