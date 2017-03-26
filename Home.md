@@ -11,3 +11,7 @@ Code looks like this
 `bash
 export x="somevalue"
 `
+```bash
+# a comment
+export x=/usr/local
+```
